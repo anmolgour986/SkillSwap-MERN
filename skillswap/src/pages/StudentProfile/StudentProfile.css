@@ -1,0 +1,159 @@
+.student-profile-page{
+    background:#f5f7fb;
+    min-height:100vh;
+    padding:50px 20px;
+}
+
+.student-profile-card{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    border-radius:18px;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.student-header{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin-bottom:35px;
+}
+
+.student-avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:48px;
+    font-weight:bold;
+}
+
+.student-info h1{
+    margin-bottom:10px;
+    color:#111827;
+}
+
+.student-info p{
+    color:#6b7280;
+    margin-bottom:6px;
+}
+
+.profile-section{
+    margin-top:30px;
+}
+
+.profile-section h2{
+    margin-bottom:15px;
+    color:#111827;
+}
+
+.profile-section p{
+    color:#4b5563;
+    line-height:1.7;
+}
+
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skills-list span{
+    background:#2563eb;
+    color:white;
+    padding:10px 16px;
+    border-radius:25px;
+}
+
+.request-btn{
+    margin-top:40px;
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.request-btn:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:768px){
+
+.student-header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.student-profile-card{
+    padding:25px;
+}
+
+}
+.profile-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.chat-btn{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.chat-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.request-btn{
+    flex:1;
+}
+
+.chat-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #28a745;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chat-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+.rejected-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #dc3545;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  opacity: 0.8;
+  cursor: not-allowed;
+}

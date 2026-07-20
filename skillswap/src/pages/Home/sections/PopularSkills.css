@@ -1,0 +1,32 @@
+.popular-skills {
+  padding: 80px 70px;
+  text-align: center;
+}
+
+.popular-skills h2 {
+  font-size: 40px;
+  margin-bottom: 45px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.skill-card {
+  padding: 14px 26px;
+  background: var(--card-color);
+  border: 1px solid var(--border-color);
+  border-radius: 40px;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-5px);
+}

@@ -1,0 +1,117 @@
+.profile-page{
+    background:#f5f7fb;
+    min-height:100vh;
+    padding:50px 20px;
+}
+
+.profile-card{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.profile-card h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:34px;
+}
+
+.profile-image{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    background:#2563eb;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:50px;
+    margin:auto;
+}
+
+.upload-btn{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.two-column{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.skills-section{
+    margin-top:30px;
+}
+
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:15px;
+}
+
+.skills-list span{
+    background:#2563eb;
+    color:white;
+    padding:10px 16px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.save-btn{
+    margin-top:35px;
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+
+.two-column{
+grid-template-columns:1fr;
+}
+
+.profile-card{
+padding:25px;
+}
+
+}

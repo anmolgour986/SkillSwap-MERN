@@ -1,0 +1,35 @@
+.cta {
+  padding: 90px 20px;
+  text-align: center;
+  background: var(--primary-color);
+  color: white;
+}
+
+.cta h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.cta p {
+  font-size: 18px;
+  margin-bottom: 35px;
+  max-width: 650px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: var(--primary-color);
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  transform: translateY(-4px);
+}
