@@ -1,7 +1,7 @@
 # 🚀 SkillSwap – Student Skill Exchange Platform
 
 ## 🌐 Live Demo
-👉skill-swap-mern-three.vercel.app
+👉https://skill-swap-mern-three.vercel.app
 
 ---
 
