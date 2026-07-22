@@ -1,3 +1,7 @@
+/* =========================
+   Navbar
+========================= */
+
 .navbar {
   width: 100%;
   height: 70px;
@@ -12,7 +16,12 @@
 
   position: sticky;
   top: 0;
+  z-index: 1000;
 }
+
+/* =========================
+   Logo
+========================= */
 
 .logo h2 {
   color: #2563eb;
@@ -20,16 +29,22 @@
   cursor: pointer;
 }
 
+/* =========================
+   Nav Links
+========================= */
+
 .nav-links {
   display: flex;
   gap: 35px;
   list-style: none;
+  align-items: center;
 }
 
 .nav-links a {
   text-decoration: none;
   color: #374151;
   font-weight: 500;
+  transition: 0.3s;
 }
 
 .nav-links a:hover {
@@ -40,8 +55,13 @@
   color: #2563eb;
 }
 
+/* =========================
+   Auth Buttons
+========================= */
+
 .auth-buttons {
   display: flex;
+  align-items: center;
   gap: 15px;
 }
 
@@ -51,6 +71,7 @@
   border-radius: 8px;
   cursor: pointer;
   font-size: 15px;
+  transition: 0.3s;
 }
 
 .login-btn {
@@ -59,8 +80,116 @@
   color: #2563eb;
 }
 
+.login-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
 .register-btn {
   background: #2563eb;
   color: white;
   border: none;
+}
+
+.register-btn:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   Hamburger
+========================= */
+
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #2563eb;
+}
+
+.mobile-auth {
+  display: none;
+}
+
+.mobile-user {
+  font-weight: 600;
+  color: #111827;
+  margin-top: 10px;
+}
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 0 20px;
+    height: 70px;
+  }
+
+  .logo h2 {
+    font-size: 24px;
+  }
+
+  .menu-icon {
+    display: block;
+    z-index: 1100;
+  }
+
+  .auth-buttons {
+    display: none;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%;
+
+    width: 100%;
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px;
+    padding: 30px 0;
+
+    transition: 0.35s ease-in-out;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .mobile-auth {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .mobile-auth button {
+    width: 100%;
+  }
+
+}
+
+/* =========================
+   Small Phones
+========================= */
+
+@media (max-width: 480px) {
+
+  .logo h2 {
+    font-size: 22px;
+  }
+
+  .menu-icon {
+    font-size: 24px;
+  }
+
 }

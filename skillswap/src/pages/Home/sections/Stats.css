@@ -16,11 +16,12 @@
   text-align: center;
 
   transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
 }
 
 .stat-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
 .stat-card h2 {
@@ -32,4 +33,71 @@
 .stat-card p {
   color: #6b7280;
   font-size: 18px;
+}
+
+/* ===========================
+          Tablet
+=========================== */
+
+@media (max-width: 992px) {
+
+  .stats {
+    padding: 50px 35px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-card h2 {
+    font-size: 34px;
+  }
+
+}
+
+/* ===========================
+          Mobile
+=========================== */
+
+@media (max-width: 768px) {
+
+  .stats {
+    padding: 40px 20px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .stat-card {
+    padding: 30px 20px;
+  }
+
+  .stat-card h2 {
+    font-size: 32px;
+  }
+
+  .stat-card p {
+    font-size: 16px;
+  }
+
+}
+
+/* ===========================
+        Small Mobile
+=========================== */
+
+@media (max-width: 480px) {
+
+  .stats {
+    padding: 35px 15px;
+  }
+
+  .stat-card {
+    padding: 25px 18px;
+  }
+
+  .stat-card h2 {
+    font-size: 28px;
+  }
+
+  .stat-card p {
+    font-size: 15px;
+  }
+
 }

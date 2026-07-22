@@ -6,6 +6,7 @@
 .popular-skills h2 {
   font-size: 40px;
   margin-bottom: 45px;
+  color: #1f2937;
 }
 
 .skills-container {
@@ -23,10 +24,84 @@
   font-weight: 500;
   transition: 0.3s;
   cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .skill-card:hover {
   background: var(--primary-color);
   color: white;
   transform: translateY(-5px);
+}
+
+/* ===========================
+          Tablet
+=========================== */
+
+@media (max-width: 992px) {
+
+  .popular-skills {
+    padding: 60px 35px;
+  }
+
+  .popular-skills h2 {
+    font-size: 34px;
+  }
+
+  .skills-container {
+    gap: 15px;
+  }
+
+}
+
+/* ===========================
+          Mobile
+=========================== */
+
+@media (max-width: 768px) {
+
+  .popular-skills {
+    padding: 50px 20px;
+  }
+
+  .popular-skills h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+  }
+
+  .skills-container {
+    gap: 12px;
+  }
+
+  .skill-card {
+    width: calc(50% - 8px);
+    padding: 14px 10px;
+    font-size: 15px;
+    border-radius: 14px;
+  }
+
+}
+
+/* ===========================
+        Small Mobile
+=========================== */
+
+@media (max-width: 480px) {
+
+  .popular-skills {
+    padding: 40px 15px;
+  }
+
+  .popular-skills h2 {
+    font-size: 26px;
+  }
+
+  .skill-card {
+    width: 100%;
+    font-size: 15px;
+    padding: 14px;
+  }
+
 }
